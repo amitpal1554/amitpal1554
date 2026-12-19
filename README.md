@@ -16,7 +16,7 @@ A team project that demonstrates health monitoring and ML-based risk screening. 
 ### GenAI Resume Analyzer
 A résumé analysis and interview prep app that uses the Gemini API to identify skill gaps and generate tailored practice questions. Built with React, Express, and MongoDB.
 
-[Demo](https://genai-resume-analyzer-ap.vercel.app/) · [Source code](https://github.com/amitpal1554/genai-resume-analyzer)
+[Live](https://genai-resume-analyzer-ap.vercel.app/) · [Source code](https://github.com/amitpal1554/genai-resume-analyzer)
 
 ### WonderLust
 A travel listings app where users can create listings, upload photos, and leave reviews. Built with Node.js, Express, MongoDB, EJS, and Cloudinary.
